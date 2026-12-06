@@ -1,10 +1,13 @@
 {
-  "version": "2.2.1",
-  "minimumVersion": "2.2.1",
+  "version": "2.2.2",
+  "minimumVersion": "2.2.2",
   "minimumSupportedVersion": "2.0.0",
-  "url": "https://github.com/jeffersonsites/atualiza-oBoostCenter/releases/download/2.2.1/BoostCenter.exe",
+  "url": "https://github.com/jeffersonsites/atualiza-oBoostCenter/releases/download/2.2.2/BoostCenter.exe",
   "notes": [
     "Interface premium aprimorada.",
+    "nova janela instalar dependências com um novo visual",
+    "nova janela limpeza personalizada com um novo visual",
+    "nova janela informações do pc com um novo visual",
     "Ícones profissionais agora adicionados.",
     "Sistema de áudio personalizado.",
     "Tela de boas-vindas sonora.",
