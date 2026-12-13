@@ -1,8 +1,8 @@
 {
-  "version": "2.2.3",
-  "minimumVersion": "2.2.3",
+  "version": "2.2.4",
+  "minimumVersion": "2.2.4",
   "minimumSupportedVersion": "2.0.0",
-  "url": "https://github.com/jeffersonsites/atualiza-oBoostCenter/releases/download/2.2.3/BoostCenter.exe",
+  "url": "https://github.com/jeffersonsites/atualiza-oBoostCenter/releases/download/2.2.4/BoostCenter.exe",
   "notes": [
     "corrigido bugs importantes da versão 2.2.2",
     "Interface premium aprimorada.",
